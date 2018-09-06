@@ -1,0 +1,65 @@
+{
+  entities: {
+    users: {
+      1: {
+        id: 1,
+        username: "username1",
+        authorId: [1,3]
+      },
+      2: {
+        id: 2,
+        username: "user222",
+        authorId: [2]
+      }
+    },
+    restaurants: {
+      1: {
+        id: 1,
+        restaurantName: "fresh-deli",
+        address: "270 marin blvd, Jersey City, NJ, 07302",
+        phoneNumber: '665-321-0000',
+        imgUrl: "https://www.freegreatpicture.com/files/photo108/53743-cut-orange-juice-and-grapefruit-and- 
+        orange.jpg"
+        reviews_id: [1,3]
+      },
+      1: {
+        id: 1,
+        restaurantName: "ramen house",
+        address: "275 W 33rd st, New York, NY, 10021",
+        phoneNumber: '661-323-5042',
+        imgUrl: "http://seonkyounglongest.com/wp-content/uploads/2018/04/shoyu-ramen-1.jpg"
+        reviews_id: [2]
+      }
+    },
+    reviews: {
+      1: {
+        id: 1,
+        userId: 1,
+        restaurantId: 1,
+        body: 'great place!',
+        rating : 5.0
+      },
+      2: {
+        id: 2,
+        userId: 1,
+        restaurantId: 2,
+        body: 'great ramen!',
+        rating : 4.5
+      },
+      3: {
+        id: 3,
+        userId: 2,
+        restaurantId: 1,
+        body: 'fresh food!',
+        rating : 4.0
+      },
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    ReviewsForm: ["Review cannot be blank"],
+  },
+  session: { currentUserId: 1 }
+}
