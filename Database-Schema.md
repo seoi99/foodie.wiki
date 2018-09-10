@@ -34,11 +34,6 @@
 <td>unique, indexed, not null</td>
 </tr>
 
-<tr>
-<td>business_owner</td>
-<td>boolean</td>
-<td>not null</td>
-</tr>
 
 </table>
 <br>
@@ -51,7 +46,80 @@
 
 <table>
 <tr>
-<th colspan = 3> Restaurant </th>
+<th colspan = 3> Business </th>
+</tr>
+
+<tr>
+<td><strong>column name</strong></td>
+<td><strong>data type</strong></td>
+<td><strong>details</strong></td>
+</tr>
+
+<tr>
+<td>Id</td>
+<td>integer</td>
+<td>not null, primary key</td>
+</tr>
+
+
+<tr>
+<td>business_name</td>
+<td>string</td>
+<td>unique, not null</td>
+</tr>
+
+<tr>
+<td>img_url</td>
+<td>string</td>
+<td>not null</td>
+</tr>
+
+<tr>
+<td>full_address</td>
+<td>string</td>
+<td>not null</td>
+</tr>
+<tr>
+<td>latitude</td>
+<td>float</td>
+<td>not null</td>
+</tr>
+
+<tr>
+<td>longitude</td>
+<td>float</td>
+<td>not null</td>
+</tr>
+
+<tr>
+<td>phone_number</td>
+<td>string</td>
+<td>not null</td>
+</tr>
+
+<tr>
+<td>website</td>
+<td>string</td>
+<td>not null</td>
+</tr>
+
+<tr>
+<td>category</td>
+<td>string</td>
+<td>not null</td>
+</tr>
+
+</table>
+<br>
+<ul>
+<li>use google map api on latitude & longitude</li>
+</ul>
+<hr> 
+
+
+<table>
+<tr>
+<th colspan = 3> Hours </th>
 </tr>
 
 <tr>
@@ -67,44 +135,35 @@
 </tr>
 
 <tr>
-<td>owner_id</td>
+<td>business_id</td>
 <td>integer</td>
-<td>foreign key, indexed, not null</td>
+<td>not null, foreign_key</td>
 </tr>
 
 <tr>
-<td>restaurant_name</td>
-<td>string</td>
-<td>unique, not null</td>
-</tr>
-
-<tr>
-<td>img_url</td>
-<td>string</td>
+<td>day</td>
+<td>integer</td>
 <td>not null</td>
 </tr>
 
 <tr>
-<td>address</td>
-<td>string</td>
+<td>open_hours</td>
+<td>integer</td>
 <td>not null</td>
 </tr>
 
 <tr>
-<td>phone_number</td>
-<td>string</td>
+<td>close_hours</td>
+<td>integer</td>
 <td>not null</td>
 </tr>
 
 </table>
 <br>
 <ul>
-<li>index on owner_id</li>
+<li>index on business_id</li>
 </ul>
 <hr> 
-
-
-
 
 
 <table>
@@ -131,7 +190,7 @@
 </tr>
 
 <tr>
-<td>restaurant_id</td>
+<td>business_id</td>
 <td>integer</td>
 <td>foreign key, indexed, not null</td>
 </tr>
@@ -152,7 +211,7 @@
 <br>
 <ul>
 <li>index on user_id</li>
-<li>index on restaurant_id</li>
+<li>index on business_id</li>
 </ul>
 <hr> 
 
