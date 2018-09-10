@@ -10,25 +10,29 @@
 
 
 * /
-   * main 
+   * main (search,)
 
 * /login
    * SessionForm
 * /signup
    * SessionForm
+
 * /businesses 
     * BusinessIndex
+
+* /businesses/search?query=stringtype
+    * BusinessIndex that matches with string type
+
 * /businesses/:businessId
     * BusinessIndexItem
-* /businesses/:businessId/reviews
     * ReviewIndex 
+
 * /businesses/:businessId/reviews/new
-    * ReviewForm
-* /businesses/:businessId/reviews/new
-    * ReviewForm
-* /users/:userId
-    * ShowReview
-    * EditReview
+    * createReviewForm
+
+* /businesses/:businessId/reviews/:reviewId
+    * editReviewForm
+
 
 
 
