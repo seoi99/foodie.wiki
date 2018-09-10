@@ -1,9 +1,14 @@
 Welcome to the foodie wiki!
 
-[Foodie Heroku] (not available)
+### Foodie Heroku
 
-+[MVP List](MVP List)
-+[Database Schema](Database Schema)
-+[FrontEnd](FrontEnd)
-+[route](BackEnd)
-+[Sample State](Sample State)
++ [MVP List](MVP-List)
+
++ [Database Schema](Database-Schema)
+
+
++ [FrontEnd Route](FrontEnd)
+
++ [Backend Route](BackEnd)
+
++ [Sample State](Sample-State)
