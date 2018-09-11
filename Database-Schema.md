@@ -34,7 +34,41 @@
 <td>unique, indexed, not null</td>
 </tr>
 
+<tr>
+<td>firstname</td>
+<td>string</td>
+<td>not null</td>
+</tr>
 
+<tr>
+<td>lastname</td>
+<td>string</td>
+<td>not null</td>
+</tr>
+
+<tr>
+<td>zipcode</td>
+<td>integer</td>
+<td>not null</td>
+</tr>
+
+<tr>
+<td>date</td>
+<td>integer</td>
+<td>not null, optional</td>
+</tr>
+
+<tr>
+<td>month</td>
+<td>integer</td>
+<td>not null, optional</td>
+</tr>
+
+<tr>
+<td>month</td>
+<td>integer</td>
+<td>not null, optional</td>
+</tr>
 </table>
 <br>
 <ul>
