@@ -65,7 +65,7 @@
 </tr>
 
 <tr>
-<td>month</td>
+<td>year</td>
 <td>integer</td>
 <td>not null, optional</td>
 </tr>
