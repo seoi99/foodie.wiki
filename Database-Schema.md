@@ -69,12 +69,6 @@
 </tr>
 
 <tr>
-<td>img_url</td>
-<td>string</td>
-<td>not null</td>
-</tr>
-
-<tr>
 <td>full_address</td>
 <td>string</td>
 <td>not null</td>
@@ -119,7 +113,7 @@
 
 <table>
 <tr>
-<th colspan = 3> Hours </th>
+<th colspan = 3> Hour </th>
 </tr>
 
 <tr>
@@ -215,3 +209,39 @@
 </ul>
 <hr> 
 
+<table>
+<tr>
+<th colspan = 3> Image </th>
+</tr>
+
+<tr>
+<td><strong>column name</strong></td>
+<td><strong>data type</strong></td>
+<td><strong>details</strong></td>
+</tr>
+
+<tr>
+<td>Id</td>
+<td>integer</td>
+<td>not null, primary key</td>
+</tr>
+
+<tr>
+<td>image_url</td>
+<td>string</td>
+<td>not null</td>
+</tr>
+
+<tr>
+<td>business_id</td>
+<td>integer</td>
+<td>foreign key, indexed, not null</td>
+</tr>
+
+</table>
+
+<br>
+<ul>
+<li>index on business_id</li>
+</ul>
+<hr> 
