@@ -22,6 +22,6 @@
 * DELETE /api/reviews/:id - removes a review
 
 ## images
-* GET /api/images = return list of all images
+* GET /api/images - return list of all images
 
 
