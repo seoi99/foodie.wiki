@@ -4,12 +4,10 @@
       1: {
         id: 1,
         username: "username1",
-        authorId: [1,3]
       },
       2: {
         id: 2,
         username: "user222",
-        authorId: [2]
       }
     },
     business: {
@@ -23,7 +21,9 @@
         imgUrl: "https://www.freegreatpicture.com/files/photo108/53743-cut-orange-juice-and-grapefruit-and- 
         orange.jpg",
         category: restaurant,
-        reviews_id: [1,3]
+        reviews_id: [1,3],
+        hours: [1,2],
+        images_id: [1,2],
       },
       1: {
         id: 1,
@@ -34,7 +34,9 @@
         phoneNumber: '661-323-5042',
         imgUrl: "http://seonkyounglongest.com/wp-content/uploads/2018/04/shoyu-ramen-1.jpg",
         category: restaurant,
-        reviews_id: [2]
+        reviews_id: [2],
+        images_id: [3,4]
+
       }
     },
     hours: {
@@ -86,6 +88,27 @@
         day: 7,
         open: 8,
         close: 8
+      },
+  images: {
+      1: {
+        id: 1,
+        businessId: 1,
+        img_url: 'www.great-picture.com/fresh_juice'
+      },
+      1: {
+        id: 1,
+        businessId: 1,
+        img_url: 'www.great-picture.com/fresh_juice'
+      },
+      1: {
+        id: 1,
+        businessId: 1,
+        img_url: 'www.great-picture.com/fresh_juice'
+      },
+      1: {
+        id: 1,
+        businessId: 1,
+        img_url: 'www.great-picture.com/fresh_juice'
       },
     reviews: {
       1: {
