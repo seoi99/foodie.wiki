@@ -11,7 +11,7 @@
 * POST /api/users - log-in
 * DELETE /api/users - log-out
 
-## business 
+## businesses
 * GET /api/businesses/ - returns all business info
 * GET /api/businesses/:id - returns single business info / this will include hours info
 
@@ -20,5 +20,8 @@
 * POST /api/reviews - creates a review
 * PATCH /api/reviews/:id - edits a review
 * DELETE /api/reviews/:id - removes a review
+
+## images
+* GET /api/images = return list of all images
 
 
